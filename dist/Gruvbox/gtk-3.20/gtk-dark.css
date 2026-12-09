@@ -1,1 +1,4 @@
-@import url("resource:///org/numixproject/gtk-3.20/dist/gtk-dark.css");
+/* Gruvbox is a dark theme: gtk.css is the dark palette, and the build named
+ * "dark" (dist/gtk-dark.css) is the light one (scss/_global.scss). An app
+ * asking for the dark variant gets the same dark palette. */
+@import url("resource:///org/numixproject/gtk-3.20/dist/gtk.css");
