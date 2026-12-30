@@ -1,3 +1,15 @@
+gruvbox-gtk (1.0.3-1) bionic; urgency=medium
+
+  [ Joseph Moon ]
+  * fedora: add generated Makefile with DESTDIR-aware install targets
+  * fedora: add generated RPM spec and COPR build entry point
+  * fix: keep the dark palette for GTK's dark variant
+
+  [ rego-port-bot ]
+  * fedora: build with Packit (PR checks, unstable on push, testing on release)
+
+ -- Regolith Linux <regolith.linux@gmail.com>  Wed, 30 Dec 2026 08:40:21 -0800
+
 gruvbox-gtk (1.0.2-2) bionic; urgency=medium
 
   [ Khosrow Moossavi ]
